@@ -9,20 +9,20 @@ This route will be run in a spring based web project.
 ## Create main project
 Run the following maven command:
 
-mvn archetype:generate -DarchetypeGroupId=se.miman.archetypes -DarchetypeArtifactId=miman-minimal-main-prj-archetype -DarchetypeVersion=1.0.0  -DgroupId=se.miman.test -Dpackage=se.miman.test -DartifactId=miman-test-prj -Dversion=1.0.0-SNAPSHOT
+`mvn archetype:generate -DarchetypeGroupId=se.miman.archetypes -DarchetypeArtifactId=miman-minimal-main-prj-archetype -DarchetypeVersion=1.0.0  -DgroupId=se.miman.test -Dpackage=se.miman.test -DartifactId=miman-test-prj -Dversion=1.0.0-SNAPSHOT`
 
 ## Create web project
 Change to the project root directory
 
-cd miman-test-prj
+`cd miman-test-prj`
 Run the following maven command:
 
-mvn archetype:generate -DarchetypeGroupId=se.miman.archetypes.camel -DarchetypeArtifactId=camel-war-archetype -DarchetypeVersion=1.0.1  -DgroupId=se.miman.test.web -Dpackage=se.miman.test.web -DartifactId=miman-test-prj-web -Dversion=1.0.0-SNAPSHOT -DparentGroupId=se.miman.test.poms.parent -DparentArtifactId=miman-test-prj-parent -DparentVersion=1.0.0-SNAPSHOT
+`mvn archetype:generate -DarchetypeGroupId=se.miman.archetypes.camel -DarchetypeArtifactId=camel-war-archetype -DarchetypeVersion=1.0.1  -DgroupId=se.miman.test.web -Dpackage=se.miman.test.web -DartifactId=miman-test-prj-web -Dversion=1.0.0-SNAPSHOT -DparentGroupId=se.miman.test.poms.parent -DparentArtifactId=miman-test-prj-parent -DparentVersion=1.0.0-SNAPSHOT`
 
 ## Create Camel route project
 Run the following maven command:
 
-mvn archetype:generate -DarchetypeGroupId=se.miman.archetypes.camel -DarchetypeArtifactId=camel-route-minimal-archetype -DarchetypeVersion=1.0.1  -DgroupId=se.miman.test.routes -Dpackage=se.miman.test.routes -DartifactId=miman-test-prj-route1 -Dversion=1.0.0-SNAPSHOT -DparentGroupId=se.miman.test.poms.parent -DparentArtifactId=miman-test-prj-parent -DparentVersion=1.0.0-SNAPSHOT
+`mvn archetype:generate -DarchetypeGroupId=se.miman.archetypes.camel -DarchetypeArtifactId=camel-route-minimal-archetype -DarchetypeVersion=1.0.1  -DgroupId=se.miman.test.routes -Dpackage=se.miman.test.routes -DartifactId=miman-test-prj-route1 -Dversion=1.0.0-SNAPSHOT -DparentGroupId=se.miman.test.poms.parent -DparentArtifactId=miman-test-prj-parent -DparentVersion=1.0.0-SNAPSHOT`
 
 # Configuring the projects
 ## Add route project to web project
